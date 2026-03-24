@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Ukrainian theme colors */
+    --background: 0 0% 100%;
+    --foreground: 210 100% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 100% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 100% 20%;
+
+    /* Ukrainian Blue */
+    --primary: 210 100% 36%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 210 100% 45%;
+    
+    /* Ukrainian Yellow */
+    --accent: 51 100% 50%;
+    --accent-foreground: 210 100% 20%;
+
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 210 100% 20%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 210 20% 45%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 30% 90%;
+    --input: 210 30% 90%;
+    --ring: 210 100% 36%;
+
+    --radius: 0.75rem;
+
+    /* Calming healthcare tokens */
+    --teal: 174 60% 45%;
+    --teal-foreground: 0 0% 100%;
+
+    /* Custom design tokens */
+    --gradient-ukraine: linear-gradient(135deg, hsl(210 100% 36%), hsl(0 0% 100%), hsl(51 100% 50%));
+    --gradient-ukraine-subtle: linear-gradient(135deg, hsl(210 100% 36% / 0.1), hsl(0 0% 100%), hsl(51 100% 50% / 0.1));
+    --gradient-ukraine-icon: linear-gradient(135deg, hsl(210 100% 45%), hsl(0 0% 98%), hsl(51 100% 55%));
+    --shadow-soft: 0 4px 20px -4px hsl(210 100% 36% / 0.08);
+    --shadow-medium: 0 8px 30px -6px hsl(210 100% 36% / 0.12);
+    --shadow-lift: 0 12px 40px -8px hsl(210 100% 36% / 0.15);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 210 100% 8%;
+    --foreground: 0 0% 98%;
+
+    --card: 210 50% 12%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 210 50% 12%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 210 100% 45%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 210 100% 55%;
+
+    --accent: 51 100% 60%;
+    --accent-foreground: 210 100% 10%;
+
+    --secondary: 210 50% 15%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 210 50% 15%;
+    --muted-foreground: 210 20% 65%;
+
+    --destructive: 0 62.8% 50.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 210 50% 20%;
+    --input: 210 50% 20%;
+    --ring: 210 100% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
